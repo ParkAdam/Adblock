@@ -85,6 +85,16 @@ blacktoon*.com##ul.navbar-nav.mr-auto > li:nth-of-type(5)
 blacktoon*.com##ul.navbar-nav.mr-auto > li:nth-of-type(6)
 blacktoon*.com##ul.navbar-nav.mr-auto > li:nth-of-type(7)
 
+!bobaedream.co.kr
+bobaedream.co.kr###wrap > div:nth-of-type(3)
+bobaedream.co.kr##body.body-community > div:nth-of-type(3)
+bobaedream.co.kr##div.conRight > div:nth-of-type(4)
+bobaedream.co.kr##div.docuArea02 > div:nth-of-type(7)
+bobaedream.co.kr##div.main-ad-area
+bobaedream.co.kr##div.rightCont02 > div:nth-of-type(1)
+bobaedream.co.kr##div.right_add.left
+bobaedream.co.kr##div.right_add.left.is-top
+
 
 ! danawa.com
 danawa.com##.main_ad_prodlist
@@ -131,6 +141,7 @@ leting.kr##div.main_widget_box.post-view-box > center:nth-of-type(1) > div
 leting.kr##div.main_widget_box.post-view-box > center:nth-of-type(2) > div
 leting.kr##div.main_widget_box.post-view-box > center:nth-of-type(3) > div
 leting.kr##div.view-wrap > section > article > div:nth-of-type(3) > div > div > iframe
+leting.kr##div.widget-side > div:nth-of-type(5)
 
 ! lineagem.inven.co.kr
 lineagem.inven.co.kr###ad-both-right-side
@@ -167,6 +178,10 @@ naver.com##DIV[id="veta_branding"]
 search.naver.com##div.api_common_banner
 search.naver.com##.book_list_wrap li[data-ad="true"]
 search.naver.com##div:is(._pl_section, ._bz_section, .sc_new).ad_section
+comic.naver.com###flex_ad_image
+comic.naver.com###flex_ad_video
+comic.naver.com###flex_no_ad
+comic.naver.com##div.ViewerView__ad_banner_area--SfK3D
 
 ! newsluv.com
 newsluv.com###google-anno-sa
@@ -203,6 +218,8 @@ ppomppu.co.kr###main_f_1 > div
 ppomppu.co.kr###r_banner_f_1
 ppomppu.co.kr##div.container > div > div:nth-of-type(2)
 ppomppu.co.kr##div.topSub-nav > div:nth-of-type(1)
+ppomppu.co.kr###cflive-toasts
+ppomppu.co.kr##div.floating-banner
 
 ! ssulcookie.com
 ssulcookie.com###flexible-sticky-outer
@@ -244,3 +261,22 @@ torrentzozo.com##a[target=_blank]:not([class=view_image])
 ytn.co.kr##.adright_box
 ytn.co.kr##.articleAd_marketing
 ytn.co.kr##.articleAd_new
+
+!etc
+av19t.com###relative > div:nth-of-type(3)
+avhot[0-9]+.com###block-25
+avhot[0-9]+.com###sidebar
+jusotour.com##div.zt-banner-wrap
+jusotour.com##div.zt-rank-grid > article:nth-of-type(3)
+jusotour.com##div.zt-rank-grid > article:nth-of-type(4)
+jusotour.com##ul.zt-menu-list > li:nth-of-type(3)
+jusotour.com##ul.zt-menu-list > li:nth-of-type(4)
+yasyadong[0-9]+.tv##div.row.top-ad-padding
+yasyadong[0-9]+.tv##div.row.top-ad-padding.isflexpc
+yasyadong[0-9]+.tv##ul.sidebar_nav > li:nth-of-type(1)
+yasyadong[0-9]+.tv##ul.sidebar_nav > li:nth-of-type(8)
+ydtour[0-9]+.sbs###spotlight-deck
+ydtour[0-9]+.sbs##div.flex.flex-wrap.justify-center.items-center
+ydtour[0-9]+.sbs##div.m-4.px-4.container.mx-auto
+ydtour[0-9]+.sbs##div.mb-3.mt-3.container.mx-auto
+ydtour[0-9]+.sbs##div.root--b74xI.bottomRight--gGeEI.slideAnimation--fWgGe
