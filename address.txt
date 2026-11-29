@@ -84,6 +84,7 @@ blacktoon*.com##div.toon-viewer-warp > div:nth-of-type(6)
 blacktoon*.com##ul.navbar-nav.mr-auto > li:nth-of-type(5)
 blacktoon*.com##ul.navbar-nav.mr-auto > li:nth-of-type(6)
 blacktoon*.com##ul.navbar-nav.mr-auto > li:nth-of-type(7)
+blacktoon*.com##body > div:nth-of-type(4)
 
 !bobaedream.co.kr
 bobaedream.co.kr###wrap > div:nth-of-type(3)
@@ -175,6 +176,7 @@ naver.com##div.Layout-module__right_top___87EEN > div:nth-of-type(4)
 naver.com##div.Layout-module__right_top___87EEN > div:nth-of-type(7)
 naver.com##div.nbanner_area
 naver.com##DIV[id="veta_branding"]
+naver.com##div.Layout-module__column_left___v9bY2 > div:nth-of-type(5)
 search.naver.com##div.api_common_banner
 search.naver.com##.book_list_wrap li[data-ad="true"]
 search.naver.com##div:is(._pl_section, ._bz_section, .sc_new).ad_section
@@ -182,6 +184,7 @@ comic.naver.com###flex_ad_image
 comic.naver.com###flex_ad_video
 comic.naver.com###flex_no_ad
 comic.naver.com##div.ViewerView__ad_banner_area--SfK3D
+
 
 ! newsluv.com
 newsluv.com###google-anno-sa
@@ -251,6 +254,17 @@ suninews.com##html > ins:nth-of-type(4)
 skidrowreloaded.com###dontfoid
 skidrowreloaded.com###fsb_image
 
+! topgirl.co
+kr*.topgirl.co##div.container-fluid.max_content > #gnb_category > ul.depth_1.clearfix.font-weight-bold > li:nth-of-type(5)
+kr*.topgirl.co##div.container-fluid.max_content > #gnb_category > ul.depth_1.clearfix.font-weight-bold > li:nth-of-type(6)
+kr*.topgirl.co##div.content_col > div:nth-of-type(2)
+kr*.topgirl.co##div.content_col > div:nth-of-type(3)
+kr*.topgirl.co##div.d-none.d-md-block
+kr*.topgirl.co##div.row.ml-lg-0 > div.col > div:nth-of-type(1)
+kr*.topgirl.co##div.row.ml-lg-0 > div.col > div:nth-of-type(3)
+kr*.topgirl.co##div.row.ml-lg-0 > div.col > div:nth-of-type(5)
+kr*.topgirl.co##div.row.ml-lg-0 > div.col > div:nth-of-type(7)
+
 ! torrentao.com
 torrentao.com##.sidebar
 
@@ -264,19 +278,25 @@ ytn.co.kr##.articleAd_new
 
 !etc
 av19t.com###relative > div:nth-of-type(3)
-avhot[0-9]+.com###block-25
-avhot[0-9]+.com###sidebar
+avhot*.com###block-25
+avhot*.com###sidebar
 jusotour.com##div.zt-banner-wrap
 jusotour.com##div.zt-rank-grid > article:nth-of-type(3)
 jusotour.com##div.zt-rank-grid > article:nth-of-type(4)
 jusotour.com##ul.zt-menu-list > li:nth-of-type(3)
 jusotour.com##ul.zt-menu-list > li:nth-of-type(4)
-yasyadong[0-9]+.tv##div.row.top-ad-padding
-yasyadong[0-9]+.tv##div.row.top-ad-padding.isflexpc
-yasyadong[0-9]+.tv##ul.sidebar_nav > li:nth-of-type(1)
-yasyadong[0-9]+.tv##ul.sidebar_nav > li:nth-of-type(8)
-ydtour[0-9]+.sbs###spotlight-deck
-ydtour[0-9]+.sbs##div.flex.flex-wrap.justify-center.items-center
-ydtour[0-9]+.sbs##div.m-4.px-4.container.mx-auto
-ydtour[0-9]+.sbs##div.mb-3.mt-3.container.mx-auto
-ydtour[0-9]+.sbs##div.root--b74xI.bottomRight--gGeEI.slideAnimation--fWgGe
+yasyadong*.tv##div.row.top-ad-padding
+yasyadong*.tv##div.row.top-ad-padding.isflexpc
+yasyadong*.tv##ul.sidebar_nav > li:nth-of-type(1)
+yasyadong*.tv##ul.sidebar_nav > li:nth-of-type(8)
+ydtour*.sbs###spotlight-deck
+ydtour*.sbs##div.flex.flex-wrap.justify-center.items-center
+ydtour*.sbs##div.m-4.px-4.container.mx-auto
+ydtour*.sbs##div.mb-3.mt-3.container.mx-auto
+ydtour*.sbs##div.root--b74xI.bottomRight--gGeEI.slideAnimation--fWgGe
+tvpang.live###advertiseMain
+tvpang.live###advertisePlayerTop
+tvpang.live##div.big-tit-area
+tvwiki[0-9]+.com###advertiseMain
+pornhub.com##li.sniperModeEngaged.alpha
+zzap[0-9]+.com###advertiseMain
