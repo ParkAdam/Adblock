@@ -1,4 +1,9 @@
 [Adblock]
+! 티스토리 광고 및 우클릭 제한 플러그인
+||daumcdn.net/tistory/*/static/plugin/PreventCopyContents/script.js^$script,domain=tistory.com
+tistory.com##.revenue_unit_wrap
+tistory.com##ins.adsbygoogle
+tistory.com##ins.kakao_ad_area
 ! 공통 광고 스크립트 (웹페이지 이동 제외)
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js^$script,domain=~youtube.com|~chzzk.naver.com
 ||pagead2.googlesyndication.com/pagead/show_ads.js^$script,domain=~youtube.com|~chzzk.naver.com
