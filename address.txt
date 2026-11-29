@@ -1,4 +1,16 @@
 [Adblock]
+! 링크 추적 매개변수 제거 (프로텍터 1.7.30+)
+*$removeparam=utm_source
+*$removeparam=utm_medium
+*$removeparam=utm_campaign
+*$removeparam=utm_content
+*$removeparam=utm_term
+
+! Skidrow Reloaded 클릭 광고
+||xkcuyldfvfxey.online^$popup,domain=skidrowreloaded.com
+||pluxpdzouwubj.space^$popup,domain=skidrowreloaded.com
+skidrowreloaded.com##+js(no-window-open-if, pluxpdzouwubj.space)
+
 ! 티스토리 광고 및 우클릭 제한 플러그인
 ||daumcdn.net/tistory/*/static/plugin/PreventCopyContents/script.js^$script,domain=tistory.com
 tistory.com##.revenue_unit_wrap
