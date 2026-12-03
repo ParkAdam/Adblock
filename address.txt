@@ -319,6 +319,7 @@ ydtour*.sbs##div.root--b74xI.bottomRight--gGeEI.slideAnimation--fWgGe
 tvpang.live###advertiseMain
 tvpang.live###advertisePlayerTop
 tvpang.live##div.big-tit-area
-tvwiki[0-9]+.com###advertiseMain
+tvwiki*.com###advertiseMain
 pornhub.com##li.sniperModeEngaged.alpha
-zzap[0-9]+.com###advertiseMain
+zzap*.com###advertiseMain
+atafeed.mycafe*.com##body.wp-singular.post-template-default.single.single-post > div:nth-of-type(3)
