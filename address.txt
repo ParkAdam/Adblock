@@ -1,4 +1,9 @@
 [Adblock]
+
+! 쿠팡 파트너스 광고 위젯
+||ads-partners.coupang.com/g.js^$script,third-party
+||ads-partners.coupang.com/widgets.html^$subdocument,third-party
+##ins:has(> iframe[src^="https://ads-partners.coupang.com/widgets.html"])
 ! 링크 추적 매개변수 제거 (프로텍터 1.7.30+)
 *$removeparam=utm_source
 *$removeparam=utm_medium
