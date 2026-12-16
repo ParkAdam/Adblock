@@ -118,6 +118,10 @@ bobaedream.co.kr##div.rightCont02 > div:nth-of-type(1)
 bobaedream.co.kr##div.right_add.left
 bobaedream.co.kr##div.right_add.left.is-top
 
+! cokcok
+cokcok*.com###menu > li:nth-of-type(7)
+cokcok*.com##div.feature-grid
+cokcok*.com##div.root--b74xI.bottomRight--gGeEI.slideAnimation--fWgGe
 
 ! danawa.com
 danawa.com##.main_ad_prodlist
@@ -199,6 +203,8 @@ naver.com##div.Layout-module__right_top___87EEN > div:nth-of-type(7)
 naver.com##div.nbanner_area
 naver.com##DIV[id="veta_branding"]
 naver.com##div.Layout-module__column_left___v9bY2 > div:nth-of-type(5)
+naver.com###search-right
+naver.com##ul.shortcut_list > li:nth-of-type(12)
 search.naver.com##div.api_common_banner
 search.naver.com##.book_list_wrap li[data-ad="true"]
 search.naver.com##div:is(._pl_section, ._bz_section, .sc_new).ad_section
@@ -323,3 +329,9 @@ tvwiki*.com###advertiseMain
 pornhub.com##li.sniperModeEngaged.alpha
 zzap*.com###advertiseMain
 atafeed.mycafe*.com##body.wp-singular.post-template-default.single.single-post > div:nth-of-type(3)
+kone.gg###s13
+fpo.xxx##div.footer-margin
+fpo.xxx##div.main-container > center
+fpo.xxx##div.sponsor
+fpo.xxx##div.top
+fpo.xxx##div.ts-im-container
