@@ -83,6 +83,41 @@ xsgcobwd.com##*
 ##[id^=banner]
 ##a[href*="bannerhit.php"]
 
+! 조중동 광고 차단
+
+chosun.com##article.layout__article-col.layout__article-main.grid__col--lg-8-1.grid__col--md-12 > div.arcad-wrapper.flex.flex--justify-center.flex--direction-column
+chosun.com##aside.layout__article-col.layout__article-right-rail.grid__col--lg-4.grid__col--md-12 > div:nth-of-type(12)
+chosun.com##aside.layout__article-col.layout__article-right-rail.grid__col--lg-4.grid__col--md-12 > div:nth-of-type(2)
+chosun.com##aside.layout__article-col.layout__article-right-rail.grid__col--lg-4.grid__col--md-12 > div:nth-of-type(6)
+chosun.com##aside.layout__article-col.layout__article-right-rail.grid__col--lg-4.grid__col--md-12 > div:nth-of-type(9)
+chosun.com##div.flex-chain-wrapper.lg.box--margin-none.box--pad-top-xl
+chosun.com##div.grid.grid__container.grid__container-centered.layout--container > div.grid__col--lg-12.grid__col--md-12.grid__col--sm-12 > div:nth-of-type(4)
+chosun.com##div.grid.grid__container.grid__container-centered.layout--container > div.grid__col--lg-12.grid__col--md-12.grid__col--sm-12 > div:nth-of-type(8)
+chosun.com##div.layout-main.box--pad-left-md.box--pad-right-md.box-md--pad-left-xxl-3 > div:nth-of-type(4) > div:nth-of-type(1)
+chosun.com##div.layout-main.box--pad-left-md.box--pad-right-md.box-md--pad-left-xxl-3 > div:nth-of-type(4) > div:nth-of-type(3)
+chosun.com##div.slick-slide.slick-active.slick-current > div > div.slick-slide--item
+chosun.com##section.article-body > div:nth-of-type(1)
+chosun.com##section.article-body > div:nth-of-type(2)
+chosun.com##section.article-body > div:nth-of-type(3)
+
+donga.com###is_relation_pc
+donga.com###view_ad02
+donga.com##div.right_wing_wrap
+donga.com##div.view_ad04.ad.p_0.bg
+donga.com##div.view_ad06.ad.box.bg
+
+joongang.co.kr###ad_art_content_btm
+joongang.co.kr###ad_art_content_mid
+joongang.co.kr###ad_art_content_six
+joongang.co.kr###offerpaywall_sc
+joongang.co.kr##div.ad_wrap.ad_video > div
+joongang.co.kr##div.ad_wrap.ad_wide.sm_hidden
+joongang.co.kr##div.ad_wrap.md_hidden.sm_hidden.fixed_right
+joongang.co.kr##div.layer_dark_popup.plotting_popup.login_proposal.plotting_mini
+joongang.co.kr##div.layer_popup.layer_for_you
+joongang.co.kr##section.chain_wrap.col_lg9.mainnews_wrap > div.ad_wrap.md_hidden.sm_hidden
+joongang.co.kr##section.topbanner.promotion_plus
+
 ! 사이트별 요소 숨김 규칙
 
 ! bbc.com
