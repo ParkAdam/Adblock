@@ -38,6 +38,8 @@ coucounews.com###google-anno-sa
 coucounews.com##ins.adsbygoogle
 coucounews.com##div.google-auto-placed
 coucounews.com##iframe[id*="_flexiblesticky_"]
+!msn
+msn.com##shadow:#entry-point-hp-wc >>> waterfall-view-feed >>> cs-super-container >>> cs-responsive-feed-layout >>> cs-responsive-card:is(#displayAdCard, #displayAdBanner, [id^="nativead-river-"])
 
 ! 요청 차단 규칙
 *.adnavi.co.kr*$third-party
