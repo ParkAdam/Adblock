@@ -119,9 +119,10 @@ bobaedream.co.kr##div.right_add.left
 bobaedream.co.kr##div.right_add.left.is-top
 
 ! cokcok
-cokcok[0-9]+.com###menu > li:nth-of-type(7)
-cokcok[0-9]+.com##div.feature-grid
-cokcok[0-9]+.com##div.root--b74xI.bottomRight--gGeEI.slideAnimation--fWgGe
+cokcok*.com###menu > li:nth-of-type(7)
+cokcok*.com##div.feature-grid
+cokcok*.com##div.root--b74xI.bottomRight--gGeEI.slideAnimation--fWgGe
+cokcok*.com###cpb-popup-banners
 
 ! danawa.com
 danawa.com##.main_ad_prodlist
