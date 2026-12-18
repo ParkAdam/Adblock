@@ -31,6 +31,7 @@ tistory.com##ins.kakao_ad_area
 ||widgets.outbrain.com/outbrain.js^$script
 ||static.tblcontent.com/libtrc/*/loader.privacy.js^$script
 ||img.mobon.net/js/common/HawkEyesMaker.js^$script,third-party
+||trafficjunky.net^
 ! 쿠쿠뉴스 기사 열람용 리워드 광고 유지
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,domain=coucounews.com
 coucounews.com###flexible-sticky-outer
@@ -280,6 +281,11 @@ philgo.com###left-wing
 philgo.com###right-wing
 philgo.com##div.v7-logo-area > div:nth-of-type(1)
 philgo.com##div.v7-logo-area > div:nth-of-type(3)
+
+! pornhub.com
+pornhub.com##div.c9pu8bkf
+pornhub.com##div.hd.clear.original
+pornhub.com##div.sideColumn.original > div:nth-of-type(1)
 
 ! ppomppu.co.kr
 ppomppu.co.kr###main_f_1
