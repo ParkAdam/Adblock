@@ -281,6 +281,12 @@ philgo.com###right-wing
 philgo.com##div.v7-logo-area > div:nth-of-type(1)
 philgo.com##div.v7-logo-area > div:nth-of-type(3)
 
+!pornhub
+pornhub.com##body.logged-out > div:nth-of-type(6)
+pornhub.com##div.caf4b98ws2khus5fuief
+pornhub.com##div.caf4b98ws2khus5fuier.caf4b98ws2khus5fuieu.hd.clear
+pornhub.com##div.caf4b98ws2khus5fuiev.clearfix.caf4b98ws2khus5fuieac > div:nth-of-type(3)
+
 ! ppomppu.co.kr
 ppomppu.co.kr###main_f_1
 ppomppu.co.kr###main_f_1 > div
