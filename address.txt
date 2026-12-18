@@ -414,3 +414,7 @@ twitter.com,x.com##div[role="article"]:has([id$="-promoted"])
 twitter.com,x.com##[data-testid="trend"]:has(a[href*="src=promoted_trend_click"],path[d$="10H8.996V8h7v7z"])
 twitter.com,x.com##[data-testid="UserCell"]:has(path[d$="10H8.996V8h7v7z"])
 twitter.com,x.com##[data-testid="eventHero"]:has(path[d$="10H8.996V8h7v7z"])
+
+! Instagram 스폰서 광고 게시물 (광고 전용 랜딩 링크)
+! Reference: https://github.com/uBlockOrigin/uAssets/issues/19731
+instagram.com##article:has(a:is([href^="https://www.facebook.com/ads/ig_redirect/"],[href^="https://facebook.com/ads/ig_redirect/"])[target="_blank"])
