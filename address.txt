@@ -223,9 +223,7 @@ mail.daum.net##div[id="daBanner"]
 facebook.com##div.x8gbvx8 > div:has(> span > div > div.x1n2onr6 div.xqtp20y a[role="link"][aria-label]):not(:has(a[href*="/marketplace/item/"]))
 facebook.com##[role="feed"] [role="article"]:not([role="article"] *):has(a:is([href^="/ads/about/?"],[href^="https://www.facebook.com/ads/about/?"])[href*="__cft__"][href*="__tn__"]:not([role="article"] [role="article"] *, [data-ad-preview="message"] *, [data-ad-comet-preview="message"] *))
 facebook.com###right_rail_container:has([aria-label$="광고 콘텐츠 메뉴 열기"], [aria-label$="Open ad content menu" i]):not(:has([role="article"]))
-
 instagram.com##article:has(a:is([href^="https://www.facebook.com/ads/ig_redirect/"],[href^="https://facebook.com/ads/ig_redirect/"])[target="_blank"])
-
 threads.com,threads.net##:is(article,[data-pressable-container="true"]):has([data-ad-rendering-role="profile_name"]):has([data-ad-rendering-role="story_message"]):has([data-ad-rendering-role^="cta-"])
 
 ! missav.live
@@ -259,7 +257,6 @@ comic.naver.com###flex_ad_image
 comic.naver.com###flex_ad_video
 comic.naver.com###flex_no_ad
 comic.naver.com##div.ViewerView__ad_banner_area--SfK3D
-
 
 ! newsluv.com
 newsluv.com###google-anno-sa
@@ -346,8 +343,6 @@ skidrowreloaded.com###dontfoid
 skidrowreloaded.com###fsb_image
 
 ! TikTok
-! Reference: https://github.com/easylist/easylist/blob/master/easylist/easylist_specific_hide.txt
-! Reference: https://github.com/AdguardTeam/AdguardFilters/issues/225183
 tiktok.com##[class*="ArticleItemContainer"]:has([data-e2e="ad-tag"])
 tiktok.com##.banner-ads
 ||tiktok.com/api/ad/tiktok_web/banner/$xhr,domain=tiktok.com
@@ -390,17 +385,14 @@ tvchak*.com###nav-dongman2
 tvchak*.com###nav-dongman3
 tvchak*.com##div.banner-box
 tvchak*.com##div.hezuo_div1
-
 tvpang.live###advertiseMain
 tvpang.live###advertisePlayerTop
 tvpang.live##div.big-tit-area
 tvpang.live##div.sidebar-menu.black_scroll > div:nth-of-type(3)
 tvpang.live##div.sidebar-menu.black_scroll > div:nth-of-type(4)
-
 zzap*.com##div.group-menu-list > div:nth-of-type(6)
 zzap*.com##div.group-menu-list > div:nth-of-type(7)
 zzap*.com###advertiseMain
-
 tvwiki*.com###advertiseMain
 
 !etc
