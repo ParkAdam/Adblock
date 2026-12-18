@@ -171,12 +171,6 @@ dcinside.com##div.rightbanner
 app.dcinside.com,m.dcinside.com##li.adv-inner
 app.dcinside.com,m.dcinside.com##*[class^="adv-group"]
 
-! Facebook
-facebook.com##div.x8gbvx8 > div:has(> span > div > div.x1n2onr6 div.xqtp20y a[role="link"][aria-label]):not(:has(a[href*="/marketplace/item/"]))
-facebook.com##[role="feed"] [role="article"]:not([role="article"] *):has(a:is([href^="/ads/about/?"],[href^="https://www.facebook.com/ads/about/?"])[href*="__cft__"][href*="__tn__"]:not([role="article"] [role="article"] *, [data-ad-preview="message"] *, [data-ad-comet-preview="message"] *))
-facebook.com###right_rail_container:has([aria-label$="광고 콘텐츠 메뉴 열기"], [aria-label$="Open ad content menu" i]):not(:has([role="article"]))
-
-
 ! fmkorea.com
 fmkorea.com###fmad_extra_wrapper_0
 fmkorea.com###fmad_wrapper_0
@@ -225,6 +219,15 @@ lineagem.inven.co.kr##ul.inven-float-alarm.roulette-open
 
 ! mail.daum.net
 mail.daum.net##div[id="daBanner"]
+
+! meta
+facebook.com##div.x8gbvx8 > div:has(> span > div > div.x1n2onr6 div.xqtp20y a[role="link"][aria-label]):not(:has(a[href*="/marketplace/item/"]))
+facebook.com##[role="feed"] [role="article"]:not([role="article"] *):has(a:is([href^="/ads/about/?"],[href^="https://www.facebook.com/ads/about/?"])[href*="__cft__"][href*="__tn__"]:not([role="article"] [role="article"] *, [data-ad-preview="message"] *, [data-ad-comet-preview="message"] *))
+facebook.com###right_rail_container:has([aria-label$="광고 콘텐츠 메뉴 열기"], [aria-label$="Open ad content menu" i]):not(:has([role="article"]))
+
+instagram.com##article:has(a:is([href^="https://www.facebook.com/ads/ig_redirect/"],[href^="https://facebook.com/ads/ig_redirect/"])[target="_blank"])
+
+threads.com,threads.net##:is(article,[data-pressable-container="true"]):has([data-ad-rendering-role="profile_name"]):has([data-ad-rendering-role="story_message"]):has([data-ad-rendering-role^="cta-"])
 
 ! missav.live
 missav.live##div.fixed.right-2.bottom-2
@@ -303,6 +306,16 @@ ppomppu.co.kr##div.topSub-nav > div:nth-of-type(1)
 ppomppu.co.kr###cflive-toasts
 ppomppu.co.kr##div.floating-banner
 
+! Reddit
+reddit.com##shreddit-ad-post
+reddit.com##shreddit-post[is-promoted]:not([is-promoted="false"])
+reddit.com##shreddit-post[data-faceplate-tracking-context*='"promoted":true']
+reddit.com##shreddit-comments-page-ad
+reddit.com##shreddit-comment-tree-ads
+reddit.com##shreddit-sidebar-ad
+old.reddit.com##.thing.promotedlink
+old.reddit.com##.native-ad-container
+
 ! ssulcookie.com
 ssulcookie.com###flexible-sticky-outer
 ssulcookie.com###google-anno-sa
@@ -333,6 +346,13 @@ suninews.com##html > ins:nth-of-type(4)
 skidrowreloaded.com###dontfoid
 skidrowreloaded.com###fsb_image
 
+! TikTok
+! Reference: https://github.com/easylist/easylist/blob/master/easylist/easylist_specific_hide.txt
+! Reference: https://github.com/AdguardTeam/AdguardFilters/issues/225183
+tiktok.com##[class*="ArticleItemContainer"]:has([data-e2e="ad-tag"])
+tiktok.com##.banner-ads
+||tiktok.com/api/ad/tiktok_web/banner/$xhr,domain=tiktok.com
+
 ! topgirl.co
 kr*.topgirl.co##div.container-fluid.max_content > #gnb_category > ul.depth_1.clearfix.font-weight-bold > li:nth-of-type(5)
 kr*.topgirl.co##div.container-fluid.max_content > #gnb_category > ul.depth_1.clearfix.font-weight-bold > li:nth-of-type(6)
@@ -349,6 +369,15 @@ torrentao.com##.sidebar
 
 ! torrentzozo.com
 torrentzozo.com##a[target=_blank]:not([class=view_image])
+
+! X (Twitter)
+twitter.com,x.com##[data-testid="cellInnerDiv"]:has(> div > div[class] > div[data-testid="placementTracking"])
+twitter.com,x.com##[data-testid="cellInnerDiv"]:has([data-testid="placementTracking"] [data-testid$="-impression-pixel"])
+twitter.com,x.com##li:has(a[id$="-promoted"]):not(:has(li a[id$="-promoted"]))
+twitter.com,x.com##div[role="article"]:has([id$="-promoted"])
+twitter.com,x.com##[data-testid="trend"]:has(a[href*="src=promoted_trend_click"],path[d$="10H8.996V8h7v7z"])
+twitter.com,x.com##[data-testid="UserCell"]:has(path[d$="10H8.996V8h7v7z"])
+twitter.com,x.com##[data-testid="eventHero"]:has(path[d$="10H8.996V8h7v7z"])
 
 ! ytn.co.kr
 ytn.co.kr##.adright_box
@@ -404,40 +433,3 @@ fpo.xxx##div.ts-im-container
 ! 특정 사이트 동영상 광고 파일
 ||cokcok.stream/assets/media/notice-cokcok.mp4^$media
 ||m129.b-cdn.net/banners/video%20advertisement/$media
-
-! X (Twitter) 광고 전용 카드 및 홍보 계정·트렌드
-! Reference: https://github.com/easylist/easylist/blob/master/easylist/easylist_specific_hide.txt
-twitter.com,x.com##[data-testid="cellInnerDiv"]:has(> div > div[class] > div[data-testid="placementTracking"])
-twitter.com,x.com##[data-testid="cellInnerDiv"]:has([data-testid="placementTracking"] [data-testid$="-impression-pixel"])
-twitter.com,x.com##li:has(a[id$="-promoted"]):not(:has(li a[id$="-promoted"]))
-twitter.com,x.com##div[role="article"]:has([id$="-promoted"])
-twitter.com,x.com##[data-testid="trend"]:has(a[href*="src=promoted_trend_click"],path[d$="10H8.996V8h7v7z"])
-twitter.com,x.com##[data-testid="UserCell"]:has(path[d$="10H8.996V8h7v7z"])
-twitter.com,x.com##[data-testid="eventHero"]:has(path[d$="10H8.996V8h7v7z"])
-
-! Instagram 스폰서 광고 게시물 (광고 전용 랜딩 링크)
-! Reference: https://github.com/uBlockOrigin/uAssets/issues/19731
-instagram.com##article:has(a:is([href^="https://www.facebook.com/ads/ig_redirect/"],[href^="https://facebook.com/ads/ig_redirect/"])[target="_blank"])
-
-! TikTok 스폰서 영상 카드 및 광고 배너
-! Reference: https://github.com/easylist/easylist/blob/master/easylist/easylist_specific_hide.txt
-! Reference: https://github.com/AdguardTeam/AdguardFilters/issues/225183
-tiktok.com##[class*="ArticleItemContainer"]:has([data-e2e="ad-tag"])
-tiktok.com##.banner-ads
-||tiktok.com/api/ad/tiktok_web/banner/$xhr,domain=tiktok.com
-
-! Threads 스폰서 광고 (PC 웹 광고 DOM 확인 전 제한적 예비 규칙)
-! Applies only if a post uses explicit Meta ad-rendering roles.
-threads.com,threads.net##:is(article,[data-pressable-container="true"]):has([data-ad-rendering-role="profile_name"]):has([data-ad-rendering-role="story_message"]):has([data-ad-rendering-role^="cta-"])
-
-! Reddit 스폰서 광고 게시물·댓글 광고 카드 (신규 및 구버전)
-! Reference: https://github.com/easylist/easylist/blob/master/easylist/easylist_specific_hide.txt
-! Reference: https://usermods.kennethballenegger.com/reddit/hide-promoted
-reddit.com##shreddit-ad-post
-reddit.com##shreddit-post[is-promoted]:not([is-promoted="false"])
-reddit.com##shreddit-post[data-faceplate-tracking-context*='"promoted":true']
-reddit.com##shreddit-comments-page-ad
-reddit.com##shreddit-comment-tree-ads
-reddit.com##shreddit-sidebar-ad
-old.reddit.com##.thing.promotedlink
-old.reddit.com##.native-ad-container
