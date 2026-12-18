@@ -429,3 +429,15 @@ tiktok.com##.banner-ads
 ! Threads 스폰서 광고 (PC 웹 광고 DOM 확인 전 제한적 예비 규칙)
 ! Applies only if a post uses explicit Meta ad-rendering roles.
 threads.com,threads.net##:is(article,[data-pressable-container="true"]):has([data-ad-rendering-role="profile_name"]):has([data-ad-rendering-role="story_message"]):has([data-ad-rendering-role^="cta-"])
+
+! Reddit 스폰서 광고 게시물·댓글 광고 카드 (신규 및 구버전)
+! Reference: https://github.com/easylist/easylist/blob/master/easylist/easylist_specific_hide.txt
+! Reference: https://usermods.kennethballenegger.com/reddit/hide-promoted
+reddit.com##shreddit-ad-post
+reddit.com##shreddit-post[is-promoted]:not([is-promoted="false"])
+reddit.com##shreddit-post[data-faceplate-tracking-context*='"promoted":true']
+reddit.com##shreddit-comments-page-ad
+reddit.com##shreddit-comment-tree-ads
+reddit.com##shreddit-sidebar-ad
+old.reddit.com##.thing.promotedlink
+old.reddit.com##.native-ad-container
