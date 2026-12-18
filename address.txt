@@ -172,7 +172,7 @@ app.dcinside.com,m.dcinside.com##li.adv-inner
 app.dcinside.com,m.dcinside.com##*[class^="adv-group"]
 
 ! Facebook
-facebook.com##div.x8gbvx8 > div:has(a[aria-label="Marketplace 광고 이미지"]):not(:has(a[href*="/marketplace/item/"]))
+facebook.com##div.x8gbvx8 > div:has(> span > div > div.x1n2onr6 div.xqtp20y a[role="link"][aria-label]):not(:has(a[href*="/marketplace/item/"]))
 
 ! fmkorea.com
 fmkorea.com###fmad_extra_wrapper_0
