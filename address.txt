@@ -171,6 +171,9 @@ dcinside.com##div.rightbanner
 app.dcinside.com,m.dcinside.com##li.adv-inner
 app.dcinside.com,m.dcinside.com##*[class^="adv-group"]
 
+! Facebook
+facebook.com##div.x8gbvx8 > div:has(a[aria-label="Marketplace 광고 이미지"]):not(:has(a[href*="/marketplace/item/"]))
+
 ! fmkorea.com
 fmkorea.com###fmad_extra_wrapper_0
 fmkorea.com###fmad_wrapper_0
@@ -286,6 +289,7 @@ philgo.com##div.v7-logo-area > div:nth-of-type(3)
 pornhub.com##div.c9pu8bkf
 pornhub.com##div.hd.clear.original
 pornhub.com##div.sideColumn.original > div:nth-of-type(1)
+pornhub.com##li.sniperModeEngaged.alpha
 
 ! ppomppu.co.kr
 ppomppu.co.kr###main_f_1
@@ -348,6 +352,26 @@ ytn.co.kr##.adright_box
 ytn.co.kr##.articleAd_marketing
 ytn.co.kr##.articleAd_new
 
+! zzapflix
+spochak.com##div.modal_flex
+tvchak*.com###advertiseMain
+tvchak*.com###nav-dongman2
+tvchak*.com###nav-dongman3
+tvchak*.com##div.banner-box
+tvchak*.com##div.hezuo_div1
+
+tvpang.live###advertiseMain
+tvpang.live###advertisePlayerTop
+tvpang.live##div.big-tit-area
+tvpang.live##div.sidebar-menu.black_scroll > div:nth-of-type(3)
+tvpang.live##div.sidebar-menu.black_scroll > div:nth-of-type(4)
+
+zzap*.com##div.group-menu-list > div:nth-of-type(6)
+zzap*.com##div.group-menu-list > div:nth-of-type(7)
+zzap*.com###advertiseMain
+
+tvwiki*.com###advertiseMain
+
 !etc
 av19t.com###relative > div:nth-of-type(3)
 avhot*.com###block-25
@@ -366,12 +390,6 @@ ydtour*.sbs##div.flex.flex-wrap.justify-center.items-center
 ydtour*.sbs##div.m-4.px-4.container.mx-auto
 ydtour*.sbs##div.mb-3.mt-3.container.mx-auto
 ydtour*.sbs##div.root--b74xI.bottomRight--gGeEI.slideAnimation--fWgGe
-tvpang.live###advertiseMain
-tvpang.live###advertisePlayerTop
-tvpang.live##div.big-tit-area
-tvwiki*.com###advertiseMain
-pornhub.com##li.sniperModeEngaged.alpha
-zzap*.com###advertiseMain
 atafeed.mycafe*.com##body.wp-singular.post-template-default.single.single-post > div:nth-of-type(3)
 kone.gg###s13
 fpo.xxx##div.footer-margin
