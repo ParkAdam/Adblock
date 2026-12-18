@@ -397,3 +397,7 @@ fpo.xxx##div.main-container > center
 fpo.xxx##div.sponsor
 fpo.xxx##div.top
 fpo.xxx##div.ts-im-container
+
+! Facebook 피드 스폰서 광고 및 우측 광고 영역
+www.facebook.com##[role="feed"] [role="article"]:not([role="article"] *):has(a:is([href^="/ads/about/?"],[href^="https://www.facebook.com/ads/about/?"])[href*="__cft__"][href*="__tn__"]:not([role="article"] [role="article"] *, [data-ad-preview="message"] *, [data-ad-comet-preview="message"] *))
+www.facebook.com###right_rail_container:has([aria-label$="광고 콘텐츠 메뉴 열기"], [aria-label$="Open ad content menu" i]):not(:has([role="article"]))
