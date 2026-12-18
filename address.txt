@@ -404,3 +404,13 @@ fpo.xxx##div.ts-im-container
 ! 특정 사이트 동영상 광고 파일
 ||cokcok.stream/assets/media/notice-cokcok.mp4^$media
 ||m129.b-cdn.net/banners/video%20advertisement/$media
+
+! X (Twitter) 광고 전용 카드 및 홍보 계정·트렌드
+! Reference: https://github.com/easylist/easylist/blob/master/easylist/easylist_specific_hide.txt
+twitter.com,x.com##[data-testid="cellInnerDiv"]:has(> div > div[class] > div[data-testid="placementTracking"])
+twitter.com,x.com##[data-testid="cellInnerDiv"]:has([data-testid="placementTracking"] [data-testid$="-impression-pixel"])
+twitter.com,x.com##li:has(a[id$="-promoted"]):not(:has(li a[id$="-promoted"]))
+twitter.com,x.com##div[role="article"]:has([id$="-promoted"])
+twitter.com,x.com##[data-testid="trend"]:has(a[href*="src=promoted_trend_click"],path[d$="10H8.996V8h7v7z"])
+twitter.com,x.com##[data-testid="UserCell"]:has(path[d$="10H8.996V8h7v7z"])
+twitter.com,x.com##[data-testid="eventHero"]:has(path[d$="10H8.996V8h7v7z"])
