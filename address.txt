@@ -400,3 +400,7 @@ fpo.xxx##div.main-container > center
 fpo.xxx##div.sponsor
 fpo.xxx##div.top
 fpo.xxx##div.ts-im-container
+
+! 특정 사이트 동영상 광고 파일
+||cokcok.stream/assets/media/notice-cokcok.mp4^$media
+||m129.b-cdn.net/banners/video%20advertisement/$media
