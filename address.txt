@@ -418,3 +418,10 @@ twitter.com,x.com##[data-testid="eventHero"]:has(path[d$="10H8.996V8h7v7z"])
 ! Instagram 스폰서 광고 게시물 (광고 전용 랜딩 링크)
 ! Reference: https://github.com/uBlockOrigin/uAssets/issues/19731
 instagram.com##article:has(a:is([href^="https://www.facebook.com/ads/ig_redirect/"],[href^="https://facebook.com/ads/ig_redirect/"])[target="_blank"])
+
+! TikTok 스폰서 영상 카드 및 광고 배너
+! Reference: https://github.com/easylist/easylist/blob/master/easylist/easylist_specific_hide.txt
+! Reference: https://github.com/AdguardTeam/AdguardFilters/issues/225183
+tiktok.com##[class*="ArticleItemContainer"]:has([data-e2e="ad-tag"])
+tiktok.com##.banner-ads
+||tiktok.com/api/ad/tiktok_web/banner/$xhr,domain=tiktok.com
