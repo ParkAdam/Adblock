@@ -425,3 +425,7 @@ instagram.com##article:has(a:is([href^="https://www.facebook.com/ads/ig_redirect
 tiktok.com##[class*="ArticleItemContainer"]:has([data-e2e="ad-tag"])
 tiktok.com##.banner-ads
 ||tiktok.com/api/ad/tiktok_web/banner/$xhr,domain=tiktok.com
+
+! Threads 스폰서 광고 (PC 웹 광고 DOM 확인 전 제한적 예비 규칙)
+! Applies only if a post uses explicit Meta ad-rendering roles.
+threads.com,threads.net##:is(article,[data-pressable-container="true"]):has([data-ad-rendering-role="profile_name"]):has([data-ad-rendering-role="story_message"]):has([data-ad-rendering-role^="cta-"])
