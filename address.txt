@@ -424,3 +424,9 @@ fpo.xxx##div.ts-im-container
 ! 특정 사이트 동영상 광고 파일
 ||cokcok.stream/assets/media/notice-cokcok.mp4^$media
 ||m129.b-cdn.net/banners/video%20advertisement/$media
+
+! Skidrow Reloaded - click-ad network filtering
+||xkcuyldfvfxey.online^$third-party,domain=skidrowreloaded.com
+||pluxpdzouwubj.space^$third-party,domain=skidrowreloaded.com
+@@||skidrowreloaded.com/wp-content/plugins/advanced-ads/admin/assets/js/advertisement.js^$script,domain=skidrowreloaded.com
+skidrowreloaded.com#@#.adsbox
