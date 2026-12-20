@@ -438,101 +438,223 @@ skidrowreloaded.com#@#.adsbox
 ! License: GNU GPL v3 - https://github.com/List-KR/List-KR/blob/master/LICENSE
 ! Modified: selected site-specific cosmetic rules and restricted network request types
 ! 광고 영역 숨김 (사이트 범위 지정)
+
+! 11st.co.kr
+search.11st.co.kr###section_topAdArea
+
+! a-ha.io
 a-ha.io##div[aria-label="advertisement"]
+a-ha.io##div[class^="teads-"]
+
+! bada.us
+bada.us##.ad-thumb
+
+! bodnara.co.kr
+bodnara.co.kr##iframe[src^="/advert/advert.php"]
+
+! chosun.com
+chosun.com##div[class~="arcad-wrapper"]
+
+! compuzone.co.kr
+compuzone.co.kr###searchArea #side_ad
+
+! coupang.com
+coupang.com##.ads-line-banner-container
+
+! damoang.net
+damoang.net##div.dm-ad-row
+
+! danawa.com
+m.danawa.com##.goods-list__ad
+prod.danawa.com##.ad-floating-banner
+prod.danawa.com##.dnw-ad-slot
+prod.danawa.com##div[class$="_ad_prodlist"]
+
+! daum.net
+entertain.daum.net##.aside_g.aside_ad
+m.cafe.daum.net##.nativead-placeholder
+m.daum.net##div[class][data-ad-media][data-ad-pubuser][data-ad-type][data-ad-width][data-ad-height]
+news.v.daum.net##ul.list_column > li.item_ad
+search.daum.net##.content_sponsor
+
+! dcinside.com
+dcinside.com##tr.ub-content:has(> td > a > em.icon_ad)
+
+! donga.com
+donga.com##div[id^="adbox_"]
+
+! dundam.xyz
+dundam.xyz##.instv-ad
+
+! enuri.com
+enuri.com##.lp-ad--naver
+
+! erdcloud.com
+www.erdcloud.com##.erd-ads-area
+
+! etnews.com
+etnews.com##div[class$="_ad_wrap"]
+
+! gmarket.co.kr
+browse.gmarket.co.kr##.box__component-sponsor-link
+
+! graynews.co.kr
+graynews.co.kr##.gn-ad
+graynews.co.kr##[data-component="AdBanner"]
+
+! hada.io
+beebs.hada.io##div.beebs-ad
+news.hada.io##div.gn-ad-slot
+
+! hankookilbo.com
+hankookilbo.com##.side-ad-box
+hankookilbo.com##div[data-ad-type="article-ad"]
+
+! hansbiz.co.kr
+hansbiz.co.kr##div.ad-view
+
+! humorpick.com
+humorpick.com##.list-body > .list-item-ad
+
+! humoruniv.com
+m.humoruniv.com##.adsbygoogle
+
+! infoloop.co.kr
+infoloop.co.kr##div[class^="pc-post-ad"]
+
+! inven.co.kr
+m.inven.co.kr##div[class^="ad-bbs-view-"]
+
+! itssa.co.kr
+itssa.co.kr##div.sally-article-comment-ad
+itssa.co.kr##div.sally-board-ad
+itssa.co.kr##div.sally-layout-ad
+itssa.co.kr##div.sally-sidebar-ad
+
+! kakao.com
+shoppinghow.kakao.com###contEtc > #nativeAdWrap
+webtoon.kakao.com##div[id^="kakao_ad_"]
+
+! kimpga.com
+kimpga.com##.ad-slot-vertical
+
+! koreatimes.co.kr
+koreatimes.co.kr##div[class^="Detail_ad-container_"]
+
+! kormedi.com
+kormedi.com##div[id^="better-ads-"]
+
+! minimap.net
+minimap.net##.feed-list-wrap .feed-item-wrap-SPONSORED
+
+! msn.com
+msn.com##csm-native-ad-card
+
+! mt.co.kr
+mt.co.kr##div.wing_ads_area
+
+! muko.kr
+muko.kr##.muko-ad-impression
+
+! naver.com
+m.naver.com##.ISSUE-BANNER-AD
+m.naver.com###MM_aside_smartad_container
+m.naver.com##div.brick-vowel > div[data-block-code="AD-SMART-CHANNEL"].MM_DA_SMARTCHANNEL
+m.search.naver.com##.square_tile_area .tile_area > .tile_list:has(._ad_icon)
+m.search.naver.com##ul[data-adlog].shop_default_list > ._product:has(._ad_icon)
+search.naver.com##div[data-foryou-append-target] > .box:has(.store_ad)
 section.blog.naver.com##.area_advertisement
+shopping.naver.com##div[class^="brandCRMProductList_"] li[class^="brandCRMProductList_item_"]:has(svg[class^="advertisementTag_"])
+stock.naver.com##div[class^="AdvertisementArea_advertisement-"]
+
+! newautopost.co.kr
 newautopost.co.kr##.pc-post-ad-header
 newautopost.co.kr##.pc-post-ad-left-wrap
 newautopost.co.kr##.pc-post-ad-right-wrap
 newautopost.co.kr##.rside-ad-01
-muko.kr##.muko-ad-impression
-damoang.net##div.dm-ad-row
-stock.naver.com##div[class^="AdvertisementArea_advertisement-"]
-prod.danawa.com##.ad-floating-banner
-dundam.xyz##.instv-ad
-m.cafe.daum.net##.nativead-placeholder
-enuri.com##.lp-ad--naver
-m.inven.co.kr##div[class^="ad-bbs-view-"]
-bada.us##.ad-thumb
-search.11st.co.kr###section_topAdArea
-qquing.net##.ad-actual
-coupang.com##.ads-line-banner-container
-shopping.naver.com##div[class^="brandCRMProductList_"] li[class^="brandCRMProductList_item_"]:has(svg[class^="advertisementTag_"])
-search.naver.com##div[data-foryou-append-target] > .box:has(.store_ad)
-m.search.naver.com##.square_tile_area .tile_area > .tile_list:has(._ad_icon)
-m.search.naver.com##ul[data-adlog].shop_default_list > ._product:has(._ad_icon)
-news1.kr##.ads-article-warp
-kimpga.com##.ad-slot-vertical
-hansbiz.co.kr##div.ad-view
-hankookilbo.com##div[data-ad-type="article-ad"]
-humorpick.com##.list-body > .list-item-ad
-zdnet.co.kr##iframe[src^="/template_ad/?aid="]
 newautopost.co.kr###coupang-ad-wrapper
-m.ohmynews.com##iframe[src^="https://ojsfile.ohmynews.com/AD_FILE/"]
-a-ha.io##div[class^="teads-"]
-donga.com##div[id^="adbox_"]
-mt.co.kr##div.wing_ads_area
-soccerline.kr##div[data-ads-url]
-browse.gmarket.co.kr##.box__component-sponsor-link
-search.daum.net##.content_sponsor
-themomstory.co.kr##.ezoic-ad
-m.humoruniv.com##.adsbygoogle
-minimap.net##.feed-list-wrap .feed-item-wrap-SPONSORED
-ppomppu.co.kr##table .list-notice-alarm-sponsor-tr
-m.ppomppu.co.kr###bbs_inform li[class^="bbs_ad"]
-shoppinghow.kakao.com###contEtc > #nativeAdWrap
-webtoon.kakao.com##div[id^="kakao_ad_"]
-kormedi.com##div[id^="better-ads-"]
-compuzone.co.kr###searchArea #side_ad
-m.danawa.com##.goods-list__ad
-ytn.co.kr##.ad_newsview_text
-ytn.co.kr##.ad_newsview_bottom
-entertain.daum.net##.aside_g.aside_ad
+
+! news1.kr
+news1.kr##.ads-article-warp
+
+! newsis.com
 mobile.newsis.com##iframe[src^="/ad_list/"]
-m.daum.net##div[class][data-ad-media][data-ad-pubuser][data-ad-type][data-ad-width][data-ad-height]
-etnews.com##div[class$="_ad_wrap"]
-hankookilbo.com##.side-ad-box
-chosun.com##div[class~="arcad-wrapper"]
-bodnara.co.kr##iframe[src^="/advert/advert.php"]
-m.naver.com###MM_aside_smartad_container
-m.naver.com##.ISSUE-BANNER-AD
-m.naver.com##div.brick-vowel > div[data-block-code="AD-SMART-CHANNEL"].MM_DA_SMARTCHANNEL
-prod.danawa.com##div[class$="_ad_prodlist"]
-news.v.daum.net##ul.list_column > li.item_ad
-now.rememberapp.co.kr##.now_content_ads__wrapper
+
+! ohmynews.com
+m.ohmynews.com##iframe[src^="https://ojsfile.ohmynews.com/AD_FILE/"]
+
+! ppomppu.co.kr
 m.ppomppu.co.kr##.google-ad
+m.ppomppu.co.kr###bbs_inform li[class^="bbs_ad"]
+ppomppu.co.kr##table .list-notice-alarm-sponsor-tr
 ppomppu.co.kr##tbody > tr[id^="page_show_ad_"]
-dcinside.com##tr.ub-content:has(> td > a > em.icon_ad)
-www.erdcloud.com##.erd-ads-area
-itssa.co.kr##div.sally-article-comment-ad
-itssa.co.kr##div.sally-sidebar-ad
-itssa.co.kr##div.sally-layout-ad
-itssa.co.kr##div.sally-board-ad
-news.hada.io##div.gn-ad-slot
-msn.com##csm-native-ad-card
-infoloop.co.kr##div[class^="pc-post-ad"]
-graynews.co.kr##[data-component="AdBanner"]
-beebs.hada.io##div.beebs-ad
-koreatimes.co.kr##div[class^="Detail_ad-container_"]
-graynews.co.kr##.gn-ad
-prod.danawa.com##.dnw-ad-slot
+
+! qquing.net
+qquing.net##.ad-actual
+
+! rememberapp.co.kr
+now.rememberapp.co.kr##.now_content_ads__wrapper
+
+! soccerline.kr
+soccerline.kr##div[data-ads-url]
+
+! themomstory.co.kr
+themomstory.co.kr##.ezoic-ad
+
+! velopers.kr
 velopers.kr##article[data-coupang-ad-placement]
 
+! ytn.co.kr
+ytn.co.kr##.ad_newsview_bottom
+ytn.co.kr##.ad_newsview_text
+
+! zdnet.co.kr
+zdnet.co.kr##iframe[src^="/template_ad/?aid="]
+
 ! 광고 전용 호스트 - 서드파티 이미지와 광고 프레임만 차단
+
+! aceplanet.co.kr
+||ad.aceplanet.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+||ads.aceplanet.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! adinc.kr
+||ad.adinc.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! adjw.co.kr
+||ad.adjw.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! admine.co.kr
+||ad.admine.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! adnmore.co.kr
+||ad.adnmore.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! adsvani.com
 ||api-external.adsvani.com^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
 ||cdn.adsvani.com^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! adwiser.kr
 ||ad.adwiser.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
 ||ad.api.adwiser.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.mediamixer.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.admine.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.adjw.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.mrab.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.mediafarm.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.cauly.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.phaserep.com^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.aceplanet.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.doyouad.com^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! ajitad.co.kr
 ||ad.ajitad.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.adnmore.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ad.adinc.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
-||ads.aceplanet.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! cauly.co.kr
+||ad.cauly.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! doyouad.com
+||ad.doyouad.com^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! mediafarm.co.kr
+||ad.mediafarm.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! mediamixer.co.kr
+||ad.mediamixer.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! mrab.co.kr
+||ad.mrab.co.kr^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
+
+! phaserep.com
+||ad.phaserep.com^$image,subdocument,third-party,domain=~youtube.com|~chzzk.naver.com|~coucounews.com|~leting.kr|~skidrowreloaded.com
 ! ======================================================================
