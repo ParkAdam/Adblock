@@ -123,6 +123,11 @@ joongang.co.kr##section.topbanner.promotion_plus
 
 ! 사이트별 요소 숨김 규칙
 
+! avsogirl
+avsogirl*.com##div.below-header-ads
+avsogirl*.com##div.sg-line-ads
+avsogirl*.com##div.sg-pops
+
 ! bbc.com
 bbc.com##.story-body__unordered-list
 
@@ -165,6 +170,20 @@ cokcok*.com###cpb-popup-banners
 
 ! danawa.com
 danawa.com##.main_ad_prodlist
+
+!darkgg*.com
+darkgg[0-9]+.com###dynamic-popup-wrap
+darkgg[0-9]+.com##div.banner-wrap
+darkgg[0-9]+.com##div.cat-nav > a:nth-of-type(10)
+darkgg[0-9]+.com##div.cat-nav > a:nth-of-type(11)
+darkgg[0-9]+.com##div.cat-nav > a:nth-of-type(12)
+darkgg[0-9]+.com##div.cat-nav > a:nth-of-type(13)
+darkgg[0-9]+.com##div.cat-nav > a:nth-of-type(7)
+darkgg[0-9]+.com##div.cat-nav > a:nth-of-type(8)
+darkgg[0-9]+.com##div.cat-nav > a:nth-of-type(9)
+darkgg[0-9]+.com##div.root--b74xI.bottomRight--gGeEI.slideAnimation--fWgGe
+darkgg[0-9]+.com##div.sub-banner-wrap
+darkgg[0-9]+.com##div.view-banner-wrap
 
 ! dcinside.com
 dcinside.com##div.leftbanner
@@ -422,6 +441,18 @@ fpo.xxx##div.main-container > center
 fpo.xxx##div.sponsor
 fpo.xxx##div.top
 fpo.xxx##div.ts-im-container
+av19c.com###content
+bono[0-9]+.com##section.site-connect-grid
+twidouga.net###footerAdBar
+twidouga.net###rank-grid > div:nth-of-type(11)
+twidouga.net###rank-grid > div:nth-of-type(4)
+twidouga.net###video-grid > div:nth-of-type(11)
+twidouga.net###video-grid > div:nth-of-type(22)
+twidouga.net###video-grid > div:nth-of-type(33)
+twidouga.net##div.E5IaTEuzNAtsJSrBDlFn.tPyL7TTPKyowd7bZWz89.kV_EoqiIUU3Y9Tas3E97.JbUtDPA_lReHm5g4paFQ
+twidouga.net##div.max-w-screen-xl.mx-auto.px-3.py-6 > div:nth-of-type(2)
+yadongparty[0-9]+.com##div.popup_container
+yadongparty[0-9]+.com##div.yd-top-banners
 
 ! 특정 사이트 동영상 광고 파일
 ||m129.b-cdn.net/banners/video%20advertisement/$media
