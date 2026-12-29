@@ -314,6 +314,7 @@ pornhub.com##div.hd.clear.original
 pornhub.com##div.sideColumn.original > div:nth-of-type(1)
 pornhub.com##li.sniperModeEngaged.alpha
 pornhub.com##div.mgp_overlayText.mgp_link.mgp_noBorder.mgp_closable
+pornhub.com##div.hlkaoymkf3f
 ||video.sacdnsedge.com/video/$media
 ||ew.phncdn.com/c6541/videos/$media
 
