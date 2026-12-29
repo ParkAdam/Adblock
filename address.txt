@@ -313,6 +313,8 @@ pornhub.com##div.c9pu8bkf
 pornhub.com##div.hd.clear.original
 pornhub.com##div.sideColumn.original > div:nth-of-type(1)
 pornhub.com##li.sniperModeEngaged.alpha
+pornhub.com##div.mgp_overlayText.mgp_link.mgp_noBorder.mgp_closable
+||video.sacdnsedge.com/video/$media
 
 ! ppomppu.co.kr
 ppomppu.co.kr###main_f_1
