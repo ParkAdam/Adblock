@@ -228,6 +228,7 @@ leting.kr##div.main_widget_box.post-view-box > center:nth-of-type(2) > div
 leting.kr##div.main_widget_box.post-view-box > center:nth-of-type(3) > div
 leting.kr##div.view-wrap > section > article > div:nth-of-type(3) > div > div > iframe
 leting.kr##div.widget-side > div:nth-of-type(5)
+leting.kr##body.responsive.is-pc > div:nth-of-type(7)
 
 ! lineagem.inven.co.kr
 lineagem.inven.co.kr###ad-both-right-side
@@ -457,6 +458,7 @@ twidouga.net##div.E5IaTEuzNAtsJSrBDlFn.tPyL7TTPKyowd7bZWz89.kV_EoqiIUU3Y9Tas3E97
 twidouga.net##div.max-w-screen-xl.mx-auto.px-3.py-6 > div:nth-of-type(2)
 yadongparty[0-9]+.com##div.popup_container
 yadongparty[0-9]+.com##div.yd-top-banners
+meokao.mycafe[0-9]+.com##div.code-block.code-block-8
 
 ! 특정 사이트 동영상 광고 파일
 ||m129.b-cdn.net/banners/video%20advertisement/$media
