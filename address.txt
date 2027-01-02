@@ -478,6 +478,29 @@ meokao.mycafe[0-9]+.com##div.code-block.code-block-8
 @@||skidrowreloaded.com/wp-content/plugins/advanced-ads/admin/assets/js/advertisement.js^$script,domain=skidrowreloaded.com
 skidrowreloaded.com#@#.adsbox
 
+! 국내 주요 사이트 광고 슬롯 및 요청
+! 다음
+www.daum.net##ins.adsbygoogle
+
+! 디시인사이드
+dcinside.com##.ad_top:has(> ins.kakao_ad_area)
+dcinside.com##ins.kakao_ad_area[id^="kakao_ad_"]
+
+! 중앙일보
+joongang.co.kr##div.ad_wrap.ad_video
+||js.admaru.com/prebid.js^$script,domain=joongang.co.kr
+||js.admaru.com/admaru.js^$script,domain=joongang.co.kr
+
+! 한겨레
+hani.co.kr##[class^="MainTopArticleListType2_ad__"]:has(> [class^="BaseAd_adWrapper__"])
+hani.co.kr##ins.adsbygoogle
+||adservice.hani.co.kr/RealMedia/ads/adstream_jx.ads/hani_desktop/$script,domain=hani.co.kr
+||adservice.hani.co.kr/RealMedia/ads/adstream_sx.ads/hani_desktop/$subdocument,domain=hani.co.kr
+||d1cykymlllue3h.cloudfront.net/js/hani_news_admaru.js^$script,domain=hani.co.kr
+
+! 다음·한겨레 Google 광고 프레임
+||googleads.g.doubleclick.net/pagead/ads^$subdocument,xmlhttprequest,domain=www.daum.net|hani.co.kr
+
 ! ======================================================================
 ! List-KR 선별 광고 차단 규칙 (2026-12-18 원본 기준)
 ! Source: https://github.com/List-KR/List-KR
