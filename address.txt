@@ -302,7 +302,9 @@ noonoo*.tv##DIV[class="partner-br-wrap "]
 noonoo*.tv##DIV[class="partner-br-wrap index"]
 
 ! philgo.com
-
+philgo.com##.v7-top-banner > a:has(> img[alt="필고 탑 배너"])
+philgo.com##:is(#left-wing,#right-wing) .wing-item > a:has(> img[alt$="날개 배너"])
+philgo.com##:is(.v7-mobile-banners,.v7-mobile-wing-banners) > a:has(> img[alt^="필고"][alt$="배너"])
 
 ! pornhub.com
 pornhub.com##div.c9pu8bkf
