@@ -302,9 +302,21 @@ noonoo*.tv##DIV[class="partner-br-wrap "]
 noonoo*.tv##DIV[class="partner-br-wrap index"]
 
 ! philgo.com
-philgo.com##.v7-top-banner > a:has(> img[alt="필고 탑 배너"])
-philgo.com##:is(#left-wing,#right-wing) .wing-item > a:has(> img[alt$="날개 배너"])
-philgo.com##:is(.v7-mobile-banners,.v7-mobile-wing-banners) > a:has(> img[alt^="필고"][alt$="배너"])
+philgo.com##.v7-logo-area > .v7-top-banner > a
+philgo.com###left-wing .wing-item > a
+philgo.com###right-wing .wing-item > a
+philgo.com##.v7-mobile-banners > a
+philgo.com##.v7-mobile-wing-banners > a
+! 필고 배너 이미지 요청
+||file.philgo.com/data/upload/3/2650063^$image,domain=philgo.com
+||file.philgo.com/data/upload/5/2822105^$image,domain=philgo.com
+||philgo.com/uploads/186431/0ed8a4c701bb79ba_1789290477.webp^$image,domain=philgo.com
+||philgo.com/uploads/186431/4e9dd7c358093f59_1792069381.gif^$image,domain=philgo.com
+||philgo.com/uploads/186431/4eeb962ea7f33904_1794471161.webp^$image,domain=philgo.com
+||philgo.com/uploads/186431/4fefaee31d328653_1796904793.webp^$image,domain=philgo.com
+||philgo.com/uploads/186431/a6149df1eb3df5af_1796300477.webp^$image,domain=philgo.com
+||philgo.com/uploads/186431/b6bb37e71b420451_1792650556.webp^$image,domain=philgo.com
+||philgo.com/uploads/186431/e6c7a3b3891a0abb_1781326835.webp^$image,domain=philgo.com
 
 ! pornhub.com
 pornhub.com##div.c9pu8bkf
